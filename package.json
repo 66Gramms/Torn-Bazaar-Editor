@@ -1,0 +1,18 @@
+{
+  "name": "torn-bazaar",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "node ./main.js",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "prettier": "^3.8.3",
+    "vite": "^8.0.12"
+  },
+  "dependencies": {
+    "html-minifier-terser": "^7.2.0"
+  }
+}
